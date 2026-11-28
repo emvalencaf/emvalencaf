@@ -3,7 +3,7 @@
         Edson Mota Valença Filho
     </p>
     <p align="center">
-        Generative AI Engineer, AWS Certified Data Engineer and AI and Cloud Practitioner
+        Generative AI Engineer | AWS Certified: Machine Learning Engineer, Solutions Architect and Data Engineer (Associate), AI Practitioner, Cloud Practitioner
     </p>
 </h2>
 
@@ -28,10 +28,11 @@ class AIMLDeveloper:
                      "typescript",
                      "sql"]
 
-        self.aws_certifications = ['AI Practitioner',
-                                   'Data Engineer',
-                                   'Cloud Practitioner',
-                                   'Solution Architect (Associate)']
+        self.aws_certifications = ['Machine Learning Engineer (Associate)',
+                                   'Solutions Architect (Associate)',
+                                   'Data Engineer (Associate)',
+                                   'AI Practitioner',
+                                   'Cloud Practitioner']
 
         self.soft_skills = ["communicative 🗣️",
                             "sociable 🤝",
@@ -43,7 +44,7 @@ class AIMLDeveloper:
     def shout_out(self):
         print("Hello there!!👋🏻 Thanks for dropping by, hope you find some of my work interesting! 🤙🏻")
 
-if ( __name__ == "main"):
+if __name__ == "__main__":
     me = AIMLDeveloper()
     me.shout_out()
 ```
@@ -71,6 +72,9 @@ I hold a **Systems Analysis and Development** degree (SENAC-PE), an **MBA in Dat
 
 ### Main Certifications
 
+<a href="https://www.credly.com/badges/9cbc62d3-c466-4396-af02-649c0a6ed877/public_url" target="_blank">
+<img src="https://images.credly.com/images/1a634b4e-3d6b-4a74-b118-c0dcb429e8d2/image.png" style="height:150px; width: 150px;" alt="AWS Certified Machine Learning Engineer Associate Badge">
+</a>
 <a href="https://www.credly.com/badges/d0f54d36-4129-4b51-b78f-9812d1921671/public_url" target="_blank">
 <img src="https://images.credly.com/images/e5c85d7f-4e50-431e-b5af-fa9d9b0596e7/image.png" style="height:150px;width:150px;" alt="AWS Certified Data Engineer Badge">
 </a>
@@ -97,9 +101,10 @@ I hold a **Systems Analysis and Development** degree (SENAC-PE), an **MBA in Dat
 ### Major Technologies
 
 ![AWS](https://img.shields.io/badge/-AWS-000?&logo=Amazon-AWS&logoColor=F90)
+![Terraform](https://img.shields.io/badge/-Terraform-000?&logo=Terraform)
 ![Docker](https://img.shields.io/badge/-Docker-000?&logo=Docker)
 ![Linux](https://img.shields.io/badge/-Linux-000?&logo=Linux)
-![Node.js](https://img.shields.io/badge/-Node.js-000?&logo=node.js)
-![Next.js](https://img.shields.io/badge/-Next.js-000?&logo=next.js)
-![Nest.js](https://img.shields.io/badge/-Nest.js-000?&logo=nest.js)
-![React](https://img.shields.io/badge/-React-000?&logo=React)
+![LangChain](https://img.shields.io/badge/-LangChain-000?&logo=LangChain)
+![LangGraph](https://img.shields.io/badge/-LangGraph-000?&logo=LangGraph)
+![FastAPI](https://img.shields.io/badge/-FastAPI-000?&logo=FastAPI)
+![Neo4j](https://img.shields.io/badge/-Neo4j-000?&logo=Neo4j)
